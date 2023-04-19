@@ -12,9 +12,10 @@ A rat trap is a trap designed to catch rats.
 * ### Spring rat trap
 Spring traps for large rodents such as rats or squirrels are powerful enough to break the animal's neck or spine. They may break human fingers as well, whereas an ordinary spring-based mousetrap is very unlikely to break a human finger. Rat spring traps may not be sensitive enough to spring when a mouse takes the bait.![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaGd6exbaFqYuuSIX5C1fsIVSc_Aaix7izVQ&usqp=CAU)
 
-### YouTube videos that aided in our information gathering
-https://youtu.be/GfKJXsxQKdE
-
+> ### YouTube videos that aided in our information gathering
+* https://youtu.be/GfKJXsxQKdE
+* https://youtu.be/2MAMy1cTbcA
+* https://www.youtube.com/watch?v=1_QcSrqPDCs
 
 |SL NO|ELECTRONICS PARTS |MECHANICAL PARTS| MECHANISM/WORKING/PRINCIPLE IDENTIFIED| LINKS |
 |-----|------------------|----------------|---------------------------------------|-------|
