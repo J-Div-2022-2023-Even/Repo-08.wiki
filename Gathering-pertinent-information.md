@@ -1,0 +1,3 @@
+|SL NO|ELECTRONICS PARTS |MECHANICAL PARTS| MECHANISM/WORKING/PRINCIPLE IDENTIFIED| LINKS |
+|-----|------------------|----------------|---------------------------------------|-------|
+|1|Infrared proximity sensor,aurdino,RGB LED,buzzer| Neodyium magnets|Infrared proximity sensor detects a rat below,it triggers two electromagnets that repel the suspension magnets, dropping the cage over the rat.The sensitivity is recaliberated every 10 minutes in a software running on an aurdino.An RGB LED indicates trap status,buzzer sounds the alaram when the rat is caught.|https://www.autodidacts.io/arduino-smart-rat-trap-in-make-magazine/|
